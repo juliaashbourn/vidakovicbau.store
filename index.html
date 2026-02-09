@@ -1,117 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vidakovicbau Store | Official</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        scroll-behavior: smooth;
-        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vidakovic Bau GmbH | Official</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+  <style>
+    html { scroll-behavior: smooth; }
+    .glass {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+    }
+  </style>
 </head>
+
 <body class="bg-gray-50 text-gray-800 font-sans">
 
-    <nav class="fixed w-full z-50 glass border-b border-gray-200">
-        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
-            <div class="text-2xl font-bold text-blue-700">VIDAKOVICBAU</div>
-            <div class="hidden md:flex space-x-6 font-medium">
-                <a href="#home" class="hover:text-blue-600">Home</a>
-                <a href="#services" class="hover:text-blue-600">Services</a>
-                <a href="#school" class="hover:text-blue-600">School</a>
-                <a href="#gallery" class="hover:text-blue-600">Projects</a>
-                <a href="#contact" class="hover:text-blue-600">Contact</a>
-            </div>
-        </div>
-    </nav>
+  <!-- NAV -->
+  <nav class="fixed w-full z-50 glass border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+      <div class="text-2xl font-bold text-blue-700">VIDAKOVIC BAU GmbH</div>
 
-    <header id="home" class="pt-32 pb-20 bg-gradient-to-r from-blue-900 to-blue-700 text-white">
-        <div class="max-w-7xl mx-auto px-4 text-center">
-            <h1 class="text-5xl font-extrabold mb-6">Building the Future of Mobility</h1>
-            <p class="text-xl mb-8 opacity-90">Official Organization & Tech Hub for Advanced Solutions.</p>
-            <a href="#contact" class="bg-white text-blue-700 px-8 py-3 rounded-full font-bold hover:bg-gray-100">Get Started</a>
-        </div>
-    </header>
+      <div class="hidden md:flex space-x-6 font-medium">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#services" class="hover:text-blue-600">Services</a>
+        <a href="#projects" class="hover:text-blue-600">Projects</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </div>
+    </div>
+  </nav>
 
-    <section id="services" class="py-20 max-w-7xl mx-auto px-4">
-        <h2 class="text-3xl font-bold text-center mb-12">Our Core Services</h2>
-        <div class="grid md:grid-cols-3 gap-8">
-            <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
-                <i class="fas fa-mobile-alt text-4xl text-blue-600 mb-4"></i>
-                <h3 class="text-xl font-bold mb-2">App Development</h3>
-                <p class="text-gray-600">Creating high-performance iOS and Android applications.</p>
-            </div>
-            <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
-                <i class="fas fa-code text-4xl text-blue-600 mb-4"></i>
-                <h3 class="text-xl font-bold mb-2">Software Solutions</h3>
-                <p class="text-gray-600">Custom enterprise software tailored to your business needs.</p>
-            </div>
-            <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
-                <i class="fas fa-cloud text-4xl text-blue-600 mb-4"></i>
-                <h3 class="text-xl font-bold mb-2">Cloud Integration</h3>
-                <p class="text-gray-600">Secure and scalable cloud infrastructure for modern apps.</p>
-            </div>
-        </div>
-    </section>
+  <!-- HERO -->
+  <header id="home" class="pt-32 pb-20 bg-gradient-to-r from-blue-900 to-blue-700 text-white">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h1 class="text-5xl font-extrabold mb-6">Vidakovic Bau GmbH</h1>
+      <p class="text-xl mb-8 opacity-90">
+        Construction & Building Finishing Contractors — Quality work, clean delivery, on time.
+      </p>
 
-    <section id="school" class="py-20 bg-gray-100">
-        <div class="max-w-7xl mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center gap-12">
-                <div class="md:w-1/2">
-                    <h2 class="text-3xl font-bold mb-6">Learning Center & Academy</h2>
-                    <p class="text-lg text-gray-700 mb-6">Our school provides professional training in mobile development and software engineering. Join our community of developers today.</p>
-                    <ul class="space-y-4">
-                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> iOS Swift & SwiftUI Expert Courses</li>
-                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> Backend Architecture & Databases</li>
-                        <li><i class="fas fa-check-circle text-green-500 mr-2"></i> UI/UX Design Principles</li>
-                    </ul>
-                </div>
-                <div class="md:w-1/2 bg-blue-600 h-64 rounded-2xl flex items-center justify-center text-white text-4xl">
-                    <i class="fas fa-graduation-cap text-6xl"></i>
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center items-center">
+        <a href="#contact" class="bg-white text-blue-700 px-8 py-3 rounded-full font-bold hover:bg-gray-100">
+          Get a Quote
+        </a>
+        <a href="tel:+4915510426162" class="border border-white px-8 py-3 rounded-full font-bold hover:bg-white/10">
+          Call: +49 155 10426162
+        </a>
+      </div>
+    </div>
+  </header>
 
-    <section id="gallery" class="py-20 max-w-7xl mx-auto px-4">
-        <h2 class="text-3xl font-bold text-center mb-12">Our Portfolio</h2>
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-            <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-500">Project 1 Image</div>
-            <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-500">Project 2 Image</div>
-            <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-500">Project 3 Image</div>
-            <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-500">Project 4 Image</div>
-        </div>
-    </section>
+  <!-- SERVICES -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-12">Our Services</h2>
 
-    <section id="about" class="py-20 bg-white">
-        <div class="max-w-4xl mx-auto px-4 text-center">
-            <h2 class="text-3xl font-bold mb-6">About the Organization</h2>
-            <p class="text-gray-600 leading-relaxed">Vidakovicbau Store is a legally registered organization dedicated to delivering top-tier digital experiences. Our team of experts works tirelessly to bridge the gap between complex technology and user-friendly interfaces.</p>
-        </div>
-    </section>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
+        <i class="fas fa-hammer text-4xl text-blue-600 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Building Finishing</h3>
+        <p class="text-gray-600">Professional finishing work with attention to detail and durability.</p>
+      </div>
 
-    <footer id="contact" class="py-20 bg-gray-900 text-white">
-        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12">
-            <div>
-                <h2 class="text-3xl font-bold mb-6">Contact Us</h2>
-                <p class="mb-4 text-gray-400">Have a question or want to join our school? Reach out to us directly.</p>
-                <div class="space-y-4">
-                    <p><i class="fas fa-envelope mr-3 text-blue-400"></i> devmob@vidakovicbau.store</p>
-                    <p><i class="fas fa-map-marker-alt mr-3 text-blue-400"></i> Madrid, Spain</p>
-                </div>
-            </div>
-            <div class="bg-gray-800 p-8 rounded-xl border border-gray-700">
-                <h3 class="text-xl font-bold mb-4">Official Inquiry</h3>
-                <p class="text-sm text-gray-400 mb-6">We typically respond within 24 business hours.</p>
-                <button class="w-full bg-blue-600 py-3 rounded-lg font-bold">Email Our Team</button>
-            </div>
+      <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
+        <i class="fas fa-border-all text-4xl text-blue-600 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Drywall & Interior Works</h3>
+        <p class="text-gray-600">Drywall installation, interior partitions, and clean, precise results.</p>
+      </div>
+
+      <div class="p-8 bg-white rounded-xl shadow-sm border border-gray-100 text-center">
+        <i class="fas fa-helmet-safety text-4xl text-blue-600 mb-4"></i>
+        <h3 class="text-xl font-bold mb-2">Renovation & Repairs</h3>
+        <p class="text-gray-600">Renovation solutions for homes and businesses—reliable and safe.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 bg-gray-100">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Projects</h2>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-600">
+          Project Image 1
         </div>
-        <div class="text-center mt-20 border-t border-gray-800 pt-8 text-sm text-gray-500">
-            &copy; 2026 Vidakovicbau Store. All rights reserved. <br>
-            <a href="#" class="underline">Privacy Policy</a> | <a href="#" class="underline">Terms of Service</a>
+        <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-600">
+          Project Image 2
         </div>
-    </footer>
+        <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-600">
+          Project Image 3
+        </div>
+        <div class="h-48 bg-gray-300 rounded-lg overflow-hidden flex items-center justify-center text-gray-600">
+          Project Image 4
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 bg-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-6">About the Company</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Vidakovic Bau GmbH provides construction and building finishing services with a focus on quality,
+        safety, and customer satisfaction. We aim to deliver clean work, strong materials, and professional results.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer id="contact" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12">
+
+      <div>
+        <h2 class="text-3xl font-bold mb-6">Contact</h2>
+        <p class="mb-4 text-gray-400">For quotes, inquiries, or project details, contact us:</p>
+
+        <div class="space-y-4">
+          <p>
+            <i class="fas fa-building mr-3 text-blue-400"></i>
+            <span class="font-semibold">Company:</span> Vidakovic Bau GmbH
+          </p>
+
+          <p>
+            <i class="fas fa-map-marker-alt mr-3 text-blue-400"></i>
+            <span class="font-semibold">Address:</span> Daimlerweg 8, 64293 Darmstadt, Hessen, Germany
+          </p>
+
+          <p>
+            <i class="fas fa-phone mr-3 text-blue-400"></i>
+            <span class="font-semibold">Phone:</span>
+            <a class="underline hover:text-white" href="tel:+4915510426162">+49 155 10426162</a>
+          </p>
+
+          <p>
+            <i class="fas fa-envelope mr-3 text-blue-400"></i>
+            <span class="font-semibold">Email:</span>
+            <a class="underline hover:text-white" href="mailto:devmob@vidakovicbau.store">devmob@vidakovicbau.store</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 p-8 rounded-xl border border-gray-700">
+        <h3 class="text-xl font-bold mb-4">Request a Quote</h3>
+        <p class="text-sm text-gray-400 mb-6">We typically respond within 24 business hours.</p>
+
+        <div class="grid gap-3">
+          <a href="mailto:devmob@vidakovicbau.store?subject=Quote%20Request%20-%20Vidakovic%20Bau%20GmbH"
+             class="w-full text-center bg-blue-600 py-3 rounded-lg font-bold hover:bg-blue-500">
+            Email Our Team
+          </a>
+
+          <a href="tel:+4915510426162"
+             class="w-full text-center border border-gray-500 py-3 rounded-lg font-bold hover:bg-white/10">
+            Call Now
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-20 border-t border-gray-800 pt-8 text-sm text-gray-500">
+      &copy; 2026 Vidakovic Bau GmbH. All rights reserved. <br>
+      <a href="#" class="underline">Privacy Policy</a> | <a href="#" class="underline">Terms of Service</a>
+    </div>
+  </footer>
 
 </body>
 </html>
